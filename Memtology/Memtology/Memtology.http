@@ -1,0 +1,6 @@
+@Memtology_HostAddress = http://localhost:5091
+
+GET {{Memtology_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
